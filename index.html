@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Портфолио сайтов</title>
+<meta name="description" content="Портфолио веб-проектов на русском. «Ворот», концепт магазина футбольной формы с 3D-футболками, бутсами, винтажем и мячами. «Монохром», концепт автосалона с семью одноцветными залами, где прокрутка ведёт камеру вокруг машины, и Torque Lab, концепт сайта сервиса спорткаров с видео при прокрутке и 3D-моделью машины. Крупные кадры сайта, описание задачи и решений, ссылка на проект.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121214);--ink:light-dark(#131316,#f2f2f3);--dim:light-dark(#5c5c63,#a4a4ab);--line:light-dark(#dcdce0,#2d2d32);--red:light-dark(#d3142a,#ff4a5a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Golos Text",system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
+header.w{padding-block:clamp(28px,5vw,64px) clamp(24px,3vw,40px)}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;margin:0 0 12px;font-weight:700;letter-spacing:-.02em}
+h2{font-size:clamp(32px,4.4vw,48px);line-height:1.05;margin:0 0 14px;font-weight:700;letter-spacing:-.02em}
+h3{font-size:19px;line-height:1.3;margin:0 0 6px;font-weight:600}
+p{margin:0;max-width:62ch}.dim{color:var(--dim)}
+img{display:block;max-width:100%;height:auto}
+.hero{background:#0b0b0c}.hero img{width:100%;max-height:78vh;object-fit:cover;object-position:right center}
+.hero.full{background:#f4f1ec}.hero.full img{max-height:none}.mono .rail img{border:0}.mono .dark{background:#4a1119;color:#f8e9e6}.mono .dark .dim,.mono .rail figcaption{color:#e3c4c1}
+.about{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);padding-block:clamp(32px,5vw,64px);align-items:start}
+dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 24px;border-top:1px solid var(--line);padding-top:18px}
+dt{color:var(--dim)}dd{margin:0}
+.go{display:inline-flex;align-items:center;min-height:48px;margin-top:24px;padding:0 24px;border-radius:8px;background:#d3142a;color:#fff;font-weight:600;text-decoration:none}
+.go:hover{background:#b20f22}a:focus-visible,.rail:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.dark{background:#0b0b0c;color:#f2f2f3;padding:clamp(32px,5vw,72px) 0}.dark .dim{color:#a9a9b0}
+.rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:24px max(5vw,16px) 12px;margin:0}
+.rail figure{flex:none;width:min(820px,84vw);margin:0;scroll-snap-align:center}
+.rail img{border-radius:10px;border:1px solid #2a2a2e}.rail figcaption{margin-top:10px;font-size:15px;color:#a9a9b0}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);padding-block:clamp(36px,5vw,72px);align-items:center}
+.phones{display:grid;grid-template-columns:1fr 1fr;gap:16px}.phones img{border-radius:22px;border:1px solid var(--line)}
+.did>div{padding:16px 0;border-top:1px solid var(--line)}
+article+article{border-top:1px solid var(--line)}
+footer{border-top:1px solid var(--line);padding:24px 0 40px;font-size:15px;color:var(--dim)}
+@media(max-width:800px){.about,.duo{grid-template-columns:1fr}}
+.shots{padding-bottom:72px}.shots h3{margin:28px 0 10px}
+.shots .row{display:flex;gap:8px}
+.shots .row button{flex:var(--r) 1 0;min-width:0;padding:0;border:0;background:none;cursor:zoom-in}
+.shots .row img{display:block;width:100%;height:auto;aspect-ratio:var(--r);object-fit:cover;border-radius:6px}
+@media(max-width:700px){.shots .row{display:grid;grid-template-columns:1fr 1fr}.shots .row img{aspect-ratio:4/3}.shots .row button:nth-child(5){grid-column:1/3}.shots .row button:nth-child(5) img{aspect-ratio:16/9}}
+#zoom{width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#111}
+#zoom img{width:100%;height:100%;object-fit:contain}
+#zoom button{position:absolute;top:16px;right:16px;min-height:48px;padding:0 20px;border:0;border-radius:8px;background:#fff;color:#111;font:600 16px/1 inherit;font-family:inherit;cursor:pointer}
+</style>
+</head>
+<body>
+<header class="w"><h1>Портфолио сайтов</h1><p class="dim">Промосайты с крупными фото, видео при прокрутке, 3D и анимацией.</p></header>
+<main>
+<article id="vorot">
+  <div class="hero full"><img src="img/vorot-d0.webp" width="1920" height="1200" alt="Первый экран «Ворота»: футболки на рельсе в бутике"></div>
+  <div class="w about">
+    <div><h2>Ворот</h2><p>Концепт магазина футбольной формы, который устроен как прогулка по бутику. Листаете вниз, и футболки на рельсе сменяются полками с бутсами, комнатой с винтажными майками и солнечным двориком с мячами. Любую вещь можно снять, повернуть и рассмотреть вблизи.</p>
+    <a class="go" href="vorot/">Открыть сайт</a></div>
+    <dl><dt>Формат</dt><dd>Концепт интернет-магазина</dd><dt>Тема</dt><dd>Футболки, бутсы, винтаж и мячи</dd><dt>В каталоге</dt><dd>76 вещей в 3D</dd><dt>Сделано</dt><dd>Название, логотип, дизайн, тексты, 3D-модели, физика, вёрстка</dd><dt>Экраны</dt><dd>Компьютер и телефон</dd></dl>
+  </div>
+  <section class="dark">
+    <div class="w"><h2>Четыре комнаты на одной странице</h2><p class="dim">Комнаты мягко растворяются одна в другой при прокрутке.</p></div>
+    <div class="rail" tabindex="0" role="region" aria-label="Кадры сайта «Ворот»">
+      <figure><img src="img/vorot-d2.webp" width="1920" height="1200" loading="lazy" alt="Бутсы на мраморных полках"><figcaption>Бутсы на мраморных полках</figcaption></figure>
+      <figure><img src="img/vorot-d4.webp" width="1920" height="1200" loading="lazy" alt="Винтажные майки у кирпичной стены с неоновой вывеской"><figcaption>Винтаж у кирпичной стены</figcaption></figure>
+      <figure><img src="img/vorot-d6.webp" width="1920" height="1200" loading="lazy" alt="Мячи в коралловом дворике у моря"><figcaption>Мячи в дворике у моря</figcaption></figure>
+      <figure><img src="img/vorot-d5.webp" width="1920" height="1200" loading="lazy" alt="Майка «Фиорентины» крупным планом"><figcaption>Майка «Фиорентины» 1991/92</figcaption></figure>
+      <figure><img src="img/vorot-d3.webp" width="1920" height="1200" loading="lazy" alt="Бутсы Nike Mercurial крупным планом"><figcaption>Nike Mercurial Vapor</figcaption></figure>
+      <figure><img src="img/vorot-d7.webp" width="1920" height="1200" loading="lazy" alt="Мяч adidas Trionda крупным планом"><figcaption>adidas Trionda</figcaption></figure>
+    </div>
+  </section>
+  <div class="w duo">
+    <img src="img/vorot-d1.webp" width="1920" height="1200" loading="lazy" style="border-radius:10px" alt="Карточка футболки с именем на спине и патчем Лиги чемпионов">
+    <div><h2>Своя футболка</h2><p>Имя и номер печатаются шрифтом той лиги, в которой играет клуб. На рукав можно выбрать патч Лиги чемпионов, Лиги Европы или Лиги конференций. Размер подскажет подбор по росту и весу.</p></div>
+  </div>
+  <div class="w duo" style="padding-top:0">
+    <div class="did">
+      <div><h3>Ткань ведёт себя как ткань</h3><p class="dim">Футболки качаются на вешалках, складываются при повороте и отзываются на курсор.</p></div>
+      <div><h3>Бутсы и мячи с весом</h3><p class="dim">Их можно подвинуть, уронить и бросить. Потом они сами вернутся на место.</p></div>
+      <div><h3>По фотографиям настоящих вещей</h3><p class="dim">Рисунок, гербы и фактура взяты со снимков, поэтому каждая вещь узнаётся вблизи.</p></div>
+    </div>
+    <div class="phones"><img src="img/vorot-m0.webp" width="780" height="1688" loading="lazy" alt="Первый экран «Ворота» на телефоне"><img src="img/vorot-m1.webp" width="780" height="1688" loading="lazy" alt="Винтажная майка сборной Бразилии на телефоне"></div>
+  </div>
+</article>
+<article id="monohrom" class="mono">
+  <div class="hero full"><img src="img/mono-d0.webp" width="1920" height="1200" alt="Первый экран «Монохрома»: семь машин в одноцветных залах"></div>
+  <div class="w about">
+    <div><h2>Монохром</h2><p>Концепт сайта для салона люксовых автомобилей. У каждой машины свой зал в цвет кузова, а прокрутка ведёт камеру вдоль борта. Дальше крупные фотографии, характеристики, расчёт кредита и запись на тест-драйв.</p>
+    <a class="go" href="monohrom/">Открыть сайт</a></div>
+    <dl><dt>Формат</dt><dd>Концепт, одностраничный сайт</dd><dt>Тема</dt><dd>Продажа люксовых автомобилей</dd><dt>Сделано</dt><dd>Название, дизайн, тексты, генерация фото и видео, анимация, вёрстка</dd><dt>Экраны</dt><dd>Компьютер и телефон</dd></dl>
+  </div>
+  <section class="dark">
+    <div class="w"><h2>Семь машин, семь залов</h2><p class="dim">Листаете вниз, и машина поворачивается от решётки к борту. Все семь крутятся в одну сторону.</p></div>
+    <div class="rail" tabindex="0" role="region" aria-label="Кадры сайта «Монохром»">
+      <figure><img src="img/mono-d1.webp" width="1920" height="1200" loading="lazy" alt="Белый Rolls-Royce Spectre в светлом зале"><figcaption>Rolls-Royce Spectre</figcaption></figure>
+      <figure><img src="img/mono-d2.webp" width="1920" height="1200" loading="lazy" alt="Зелёный Bentley Continental GT в изумрудном зале"><figcaption>Bentley Continental GT</figcaption></figure>
+      <figure><img src="img/mono-d3.webp" width="1920" height="1200" loading="lazy" alt="Бордовый Mercedes-Maybach в бордовом зале"><figcaption>Mercedes-Maybach S 680</figcaption></figure>
+      <figure><img src="img/mono-d4.webp" width="1920" height="1200" loading="lazy" alt="Жёлтый Ferrari Purosangue в жёлтом зале"><figcaption>Ferrari Purosangue</figcaption></figure>
+      <figure><img src="img/mono-d5.webp" width="1920" height="1200" loading="lazy" alt="Голубой Porsche 911 в голубом зале"><figcaption>Porsche 911 Turbo S</figcaption></figure>
+      <figure><img src="img/mono-d7.webp" width="1920" height="1200" loading="lazy" alt="Оливковый BMW M4 в оливковом зале"><figcaption>BMW M4</figcaption></figure>
+      <figure><img src="img/mono-d8.webp" width="1920" height="1200" loading="lazy" alt="Чёрный Audi RS 7 в графитовом зале"><figcaption>Audi RS 7</figcaption></figure>
+    </div>
+  </section>
+  <div class="w duo">
+    <img style="border-radius:10px" src="img/mono-d6.webp" width="1920" height="1200" loading="lazy" alt="Расчёт кредита с ползунками">
+    <div><h2>Кредит за три движения</h2><p>Первый взнос, срок и ставка меняются ползунками, платёж пересчитывается сразу. Фон берёт цвет выбранной машины.</p></div>
+  </div>
+  <div class="w duo" style="padding-top:0">
+    <div class="did">
+      <div><h3>Фото на весь экран</h3><p class="dim">Нажатие открывает снимок целиком, остальные листаются пальцем или стрелками.</p></div>
+      <div><h3>Салон рядом с цифрами</h3><p class="dim">Рядом с фото салона четыре главные характеристики.</p></div>
+      <div><h3>Запись на тест-драйв</h3><p class="dim">Машина подставляется сама, форма проверяет дату, имя и телефон.</p></div>
+    </div>
+    <div class="phones"><img src="img/mono-m0.webp" width="780" height="1688" loading="lazy" alt="Первый экран «Монохрома» на телефоне"><img src="img/mono-m1.webp" width="780" height="1688" loading="lazy" alt="Зал Porsche на телефоне"></div>
+  </div>
+  <section class="w shots"><h2>Все фотографии</h2><p class="dim">Нажмите на снимок, чтобы открыть его целиком.</p>
+    <h3>Rolls-Royce Spectre</h3><div class="row"><button type="button" style="--r:1.779" aria-label="Открыть: Rolls-Royce Spectre, спереди"><img src="img/ph-rr-1.webp" width="1800" height="1012" loading="lazy" alt="Rolls-Royce Spectre, спереди"></button><button type="button" style="--r:1.779" aria-label="Открыть: Rolls-Royce Spectre, сзади"><img src="img/ph-rr-2.webp" width="1800" height="1012" loading="lazy" alt="Rolls-Royce Spectre, сзади"></button><button type="button" style="--r:1.000" aria-label="Открыть: Rolls-Royce Spectre, деталь"><img src="img/ph-rr-3.webp" width="1500" height="1500" loading="lazy" alt="Rolls-Royce Spectre, деталь"></button><button type="button" style="--r:1.333" aria-label="Открыть: Rolls-Royce Spectre, салон"><img src="img/ph-rr-in.webp" width="1800" height="1350" loading="lazy" alt="Rolls-Royce Spectre, салон"></button></div>
+    <h3>Bentley Continental GT</h3><div class="row"><button type="button" style="--r:1.779" aria-label="Открыть: Bentley Continental GT, спереди"><img src="img/ph-be-1.webp" width="1800" height="1012" loading="lazy" alt="Bentley Continental GT, спереди"></button><button type="button" style="--r:1.779" aria-label="Открыть: Bentley Continental GT, сзади"><img src="img/ph-be-2.webp" width="1800" height="1012" loading="lazy" alt="Bentley Continental GT, сзади"></button><button type="button" style="--r:1.000" aria-label="Открыть: Bentley Continental GT, деталь"><img src="img/ph-be-3.webp" width="1500" height="1500" loading="lazy" alt="Bentley Continental GT, деталь"></button><button type="button" style="--r:1.333" aria-label="Открыть: Bentley Continental GT, салон"><img src="img/ph-be-in.webp" width="1800" height="1350" loading="lazy" alt="Bentley Continental GT, салон"></button></div>
+    <h3>Mercedes-Maybach S 680</h3><div class="row"><button type="button" style="--r:1.779" aria-label="Открыть: Mercedes-Maybach S 680, спереди"><img src="img/ph-mb-1.webp" width="1800" height="1012" loading="lazy" alt="Mercedes-Maybach S 680, спереди"></button><button type="button" style="--r:1.779" aria-label="Открыть: Mercedes-Maybach S 680, сзади"><img src="img/ph-mb-2.webp" width="1800" height="1012" loading="lazy" alt="Mercedes-Maybach S 680, сзади"></button><button type="button" style="--r:1.000" aria-label="Открыть: Mercedes-Maybach S 680, деталь"><img src="img/ph-mb-3.webp" width="1500" height="1500" loading="lazy" alt="Mercedes-Maybach S 680, деталь"></button><button type="button" style="--r:1.333" aria-label="Открыть: Mercedes-Maybach S 680, салон"><img src="img/ph-mb-in.webp" width="1800" height="1350" loading="lazy" alt="Mercedes-Maybach S 680, салон"></button></div>
+    <h3>Ferrari Purosangue</h3><div class="row"><button type="button" style="--r:1.779" aria-label="Открыть: Ferrari Purosangue, спереди"><img src="img/ph-fe-1.webp" width="1800" height="1012" loading="lazy" alt="Ferrari Purosangue, спереди"></button><button type="button" style="--r:1.779" aria-label="Открыть: Ferrari Purosangue, сзади"><img src="img/ph-fe-2.webp" width="1800" height="1012" loading="lazy" alt="Ferrari Purosangue, сзади"></button><button type="button" style="--r:1.000" aria-label="Открыть: Ferrari Purosangue, деталь"><img src="img/ph-fe-3.webp" width="1500" height="1500" loading="lazy" alt="Ferrari Purosangue, деталь"></button><button type="button" style="--r:1.333" aria-label="Открыть: Ferrari Purosangue, салон"><img src="img/ph-fe-in.webp" width="1800" height="1350" loading="lazy" alt="Ferrari Purosangue, салон"></button></div>
+    <h3>Porsche 911 Turbo S</h3><div class="row"><button type="button" style="--r:1.779" aria-label="Открыть: Porsche 911 Turbo S, спереди"><img src="img/ph-po-1.webp" width="1800" height="1012" loading="lazy" alt="Porsche 911 Turbo S, спереди"></button><button type="button" style="--r:1.779" aria-label="Открыть: Porsche 911 Turbo S, сзади"><img src="img/ph-po-2.webp" width="1800" height="1012" loading="lazy" alt="Porsche 911 Turbo S, сзади"></button><button type="button" style="--r:1.000" aria-label="Открыть: Porsche 911 Turbo S, деталь"><img src="img/ph-po-3.webp" width="1500" height="1500" loading="lazy" alt="Porsche 911 Turbo S, деталь"></button><button type="button" style="--r:1.333" aria-label="Открыть: Porsche 911 Turbo S, салон"><img src="img/ph-po-in.webp" width="1800" height="1350" loading="lazy" alt="Porsche 911 Turbo S, салон"></button></div>
+    <h3>BMW M4</h3><div class="row"><button type="button" style="--r:1.779" aria-label="Открыть: BMW M4, спереди"><img src="img/ph-m4-1.webp" width="1800" height="1012" loading="lazy" alt="BMW M4, спереди"></button><button type="button" style="--r:1.779" aria-label="Открыть: BMW M4, сзади"><img src="img/ph-m4-2.webp" width="1800" height="1012" loading="lazy" alt="BMW M4, сзади"></button><button type="button" style="--r:1.000" aria-label="Открыть: BMW M4, деталь"><img src="img/ph-m4-3.webp" width="1600" height="1600" loading="lazy" alt="BMW M4, деталь"></button><button type="button" style="--r:1.333" aria-label="Открыть: BMW M4, салон"><img src="img/ph-m4-in.webp" width="1800" height="1350" loading="lazy" alt="BMW M4, салон"></button><button type="button" style="--r:1.714" aria-label="Открыть: BMW M4, в темноте"><img src="img/ph-m4-0.webp" width="1800" height="1050" loading="lazy" alt="BMW M4, в темноте"></button></div>
+    <h3>Audi RS 7</h3><div class="row"><button type="button" style="--r:1.779" aria-label="Открыть: Audi RS 7, спереди"><img src="img/ph-rs-1.webp" width="1800" height="1012" loading="lazy" alt="Audi RS 7, спереди"></button><button type="button" style="--r:1.779" aria-label="Открыть: Audi RS 7, сзади"><img src="img/ph-rs-2.webp" width="1800" height="1012" loading="lazy" alt="Audi RS 7, сзади"></button><button type="button" style="--r:1.000" aria-label="Открыть: Audi RS 7, деталь"><img src="img/ph-rs-3.webp" width="1500" height="1500" loading="lazy" alt="Audi RS 7, деталь"></button><button type="button" style="--r:1.333" aria-label="Открыть: Audi RS 7, салон"><img src="img/ph-rs-in.webp" width="1800" height="1350" loading="lazy" alt="Audi RS 7, салон"></button><button type="button" style="--r:1.779" aria-label="Открыть: Audi RS 7, в темноте"><img src="img/ph-rs-0.webp" width="1800" height="1012" loading="lazy" alt="Audi RS 7, в темноте"></button></div>
+  </section>
+</article>
+<article id="torque-lab">
+  <div class="hero"><img src="img/torque-d1.webp" width="1440" height="900" alt="Torque Lab: суперкар разбирается на узлы при прокрутке страницы"></div>
+  <div class="w about">
+    <div><h2>Torque Lab</h2><p>Концепт сайта для сервиса спортивных автомобилей. Посетитель листает страницу, и суперкар разбирается на узлы, показывает каждый и собирается обратно. Ту же машину можно покрутить в 3D и запустить её «диагностику».</p>
+    <a class="go" href="torque-lab/">Открыть сайт</a></div>
+    <dl><dt>Формат</dt><dd>Концепт, одностраничный сайт</dd><dt>Тема</dt><dd>Сервис и диагностика спорткаров</dd><dt>Сделано</dt><dd>Название, логотип, дизайн, тексты, анимация, 3D, вёрстка</dd><dt>Экраны</dt><dd>Компьютер и телефон</dd></dl>
+  </div>
+  <section class="dark">
+    <div class="w"><h2>История при прокрутке</h2><p class="dim">Видео управляется колесом мыши или пальцем: вперёд, назад и с любой скоростью.</p></div>
+    <div class="rail" tabindex="0" role="region" aria-label="Кадры сайта Torque Lab">
+      <figure><img src="img/torque-d0.webp" width="1440" height="900" alt="Первый экран с машиной спереди"><figcaption>Первый экран</figcaption></figure>
+      <figure><img src="img/torque-d2.webp" width="1440" height="900" loading="lazy" alt="Экран о двигателе с коленвалом и поршнями"><figcaption>Двигатель и турбины</figcaption></figure>
+      <figure><img src="img/torque-d3.webp" width="1440" height="900" loading="lazy" alt="Экран о подвеске и тормозах с разобранной машиной"><figcaption>Подвеска и тормоза</figcaption></figure>
+      <figure><img src="img/torque-d4.webp" width="1440" height="900" loading="lazy" alt="Финальный экран с собранной машиной и кнопкой записи"><figcaption>Финал и запись</figcaption></figure>
+    </div>
+  </section>
+  <div class="w duo">
+    <img src="img/torque-d3d.webp" width="1440" height="900" loading="lazy" style="border-radius:10px" alt="3D-модель машины с точками осмотра и кнопкой диагностики">
+    <div><h2>Машина в 3D</h2><p>Модель построена по кадрам того же видео. Нажатие на точку поворачивает машину к нужному узлу и открывает описание проверки. Луч диагностики проходит вдоль кузова и зажигает точки по очереди.</p></div>
+  </div>
+  <div class="w duo" style="padding-top:0">
+    <div class="did">
+      <div><h3>Заставка с тахометром</h3><p class="dim">Стрелка уходит в красную зону, затем появляется логотип.</p></div>
+      <div><h3>481 кадр в прокрутке</h3><p class="dim">Сначала грузится каждый восьмой, поэтому листать можно, не дожидаясь остальных.</p></div>
+      <div><h3>Навигация по сценам</h3><p class="dim">Точки сбоку переносят сразу к нужной части истории.</p></div>
+      <div><h3>Форма записи</h3><p class="dim">Номер телефона оформляется при вводе, неполный номер форма не принимает.</p></div>
+    </div>
+    <div class="phones"><img src="img/torque-m0.webp" width="780" height="1688" loading="lazy" alt="Первый экран Torque Lab на телефоне"><img src="img/torque-m3d.webp" width="780" height="1688" loading="lazy" alt="3D-осмотр Torque Lab на телефоне"></div>
+  </div>
+</article>
+</main>
+<footer><div class="w">«Ворот», «Монохром» и Torque Lab — концепты, компании вымышлены. Работы не связаны с клубами, спортивными брендами и производителями автомобилей.</div></footer>
+<dialog id="zoom" aria-label="Фотография"><img alt=""><button type="button">Закрыть</button></dialog>
+<script>{const z=document.getElementById('zoom'),i=z.querySelector('img');for(const b of document.querySelectorAll('.shots .row button'))b.onclick=()=>{const m=b.querySelector('img');i.src=m.src;i.alt=m.alt;z.showModal()};z.onclick=()=>z.close()}</script>
+<script src="lenis.min.js"></script>
+<script>if(window.Lenis&&!matchMedia("(prefers-reduced-motion:reduce)").matches){const l=new Lenis({lerp:.09,wheelMultiplier:.9,anchors:true,prevent:n=>n.closest?.("dialog")});requestAnimationFrame(function f(t){l.raf(t);requestAnimationFrame(f)})}</script>
+</body>
+</html>
